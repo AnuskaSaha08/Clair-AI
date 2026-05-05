@@ -18,6 +18,12 @@ export default {
         display: ['var(--font-display)', 'serif'],
         body: ['var(--font-body)', 'sans-serif'],
       },
+      fontSize: {
+        'display': ['clamp(3rem, 10vw, 6rem)', { lineHeight: '1', fontWeight: '900' }],
+        'h1': ['3.5rem', { lineHeight: '1.2', fontWeight: '800' }],
+        'h2': ['2.75rem', { lineHeight: '1.2', fontWeight: '800' }],
+        'h3': ['1.75rem', { lineHeight: '1.4', fontWeight: '700' }],
+      },
     },
   },
   plugins: [],

@@ -39,7 +39,7 @@ export default function Navbar() {
               search
             </span>
           </div>
-          <span className="font-black tracking-tighter text-[#051321] font-display text-3xl">Clair</span>
+          <span className="font-bold tracking-tight text-[#051321] font-display text-3xl">Clair</span>
         </Link>
         <div className="hidden md:flex items-center gap-8 font-manrope text-sm font-semibold tracking-tight">
           <a href="#hero" className="text-[#051321] nav-link nav-link-animated">Features</a>

@@ -19,7 +19,7 @@ export default function Prefooter() {
           </div>
         </div>
         <div className="space-y-stack-md stagger-item" style={{ transitionDelay: "200ms" }}>
-          <h2 className="font-display text-[40px] text-primary leading-tight">Calm. Analytical. Trustworthy.</h2>
+          <h2 className="font-display text-h2 text-primary leading-tight">Calm. Analytical. Trustworthy.</h2>
           <p className="text-body-lg text-on-surface-variant">
             In an era of information overload, Clair serves as a dedicated cognitive layer for journalists, researchers,
             and students. We don't just tell you what's true; we give you the tools to understand the truth yourself.

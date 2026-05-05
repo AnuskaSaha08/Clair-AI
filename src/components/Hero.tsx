@@ -51,10 +51,10 @@ export default function Hero() {
   return (
     <section
       ref={heroRef}
-      className="reveal max-w-7xl mx-auto px-8 py-20 lg:py-32 grid lg:grid-cols-12 gap-16 items-center"
+      className="reveal max-w-7xl mx-auto px-8 py-32 lg:py-48 grid lg:grid-cols-12 gap-16 items-center"
       id="hero"
     >
-      <div ref={parallaxRef} className="lg:col-span-5 space-y-stack-md" id="hero-parallax-container">
+      <div ref={parallaxRef} className="lg:col-span-5 space-y-10" id="hero-parallax-container">
         <div
           className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/30 border border-secondary/20 text-secondary font-label-md stagger-item"
           style={{ transitionDelay: "100ms" }}
@@ -63,10 +63,11 @@ export default function Hero() {
           <span>High-Signal Processing</span>
         </div>
         <h1
-          className="font-display text-display text-primary max-w-md stagger-item"
+          className="font-display text-6xl md:text-8xl font-black text-primary max-w-2xl stagger-item leading-[0.95]"
           style={{ transitionDelay: "200ms" }}
         >
-          Analyze News. <span style={{ color: "#800020" }}>Understand</span>{" "}
+          Analyze news.<br />
+          <span style={{ color: "#800020" }} className="block">understand</span>
           <span className="animate-word underline-slide inline-block mb-1" id="evidence-word">
             {evidenceText.split("").map((char, i) => (
               <span key={i} style={{ transitionDelay: `${i * 40 + 600}ms` }}>
@@ -81,23 +82,6 @@ export default function Hero() {
         >
           Evidence-based evaluation and thoughtful verification designed for the high-information age.
         </p>
-        <div className="flex items-center gap-4 pt-4 stagger-item" style={{ transitionDelay: "400ms" }}>
-          <div className="flex -space-x-3">
-            {[
-              "https://lh3.googleusercontent.com/aida-public/AB6AXuBNzcHuGqvlNn9tuL8zENZRMbA9XW0ecf18qiCxaHUKpQBHYMpMdsp3-J4ILLCkEFDY7P2mvbVtfpg-UNoazEzhxxNwTiYvMWvSPBHFeyEgAMAlEpMPEiueSHWjOsh443uvwyuWx3RbeIn9Cox1kkFQ26zGoNJMoZb3w9Rx-Lx0LT1Agt9Qjr_E1mtoV4KakLc0mrAa4SdO8NMj2fDUD1080AWMvLj4aRByfl3XqF50P1BXz6GP7EWO2BVbE4ClZ5zOm76t6lKhHA",
-              "https://lh3.googleusercontent.com/aida-public/AB6AXuAQSAGyCpveOLWzVjjCoTUQy_A4pbWyle17j7RxbptIRbibIpIW7qTkLtFCVV9CPT_1_PDTd1B3RTXeiQmoUR-GBgK1LRI1ICKvFe6ziuuYVr3QZrUUQkKrIA3-g1P1pGff4zmTJOsoLbKK1urW7vOFSmYZUzHZ4vQBrUdTnbiNhnkdCozsLcvEsXlhqSsjA2p2Fo-7RUMVbyPpqORnuFRCcBPsR5K-Xo4DKtbWdKvluFfVEgrtiKkU-gCmT8q1MWGpUzfvUarpKg",
-              "https://lh3.googleusercontent.com/aida-public/AB6AXuCr-7IycufVjm3BJpNAXpPTkOsPQdlig2qSX2fbImoCNECq8Qu1PTkBq9S6J9F0XpfOjTMqm5QngoU3t1Xyi0XI71lj8b1mrhPK-ZOZShJBZ2k7n8viTLwT6zE1le3Pz6cwEA59khuAeFiQCyMBeuOuBbKVXxgpkS9yfwzgqOHaJCdzkp2pugrRMGmRSh2dl-sD-pasEIK_9RYl5HeQ6v_SyKuAoZMyLI-lzImeuJgU-3PBgyiKpfHY0Z_3mZnuaniSf7lQJkM35A",
-            ].map((src, i) => (
-              <img
-                key={i}
-                className="w-10 h-10 rounded-full border-2 border-background hover:z-10 hover:scale-110 transition-transform cursor-pointer"
-                src={src}
-                alt={`User ${i + 1}`}
-              />
-            ))}
-          </div>
-          <p className="text-caption text-on-surface-variant">Trusted by 12,000+ critical thinkers</p>
-        </div>
       </div>
 
       <div

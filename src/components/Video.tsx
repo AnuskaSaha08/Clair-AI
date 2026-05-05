@@ -2,9 +2,9 @@
 
 export default function Video() {
   return (
-    <section className="reveal max-w-7xl mx-auto px-6 md:px-12 py-24 space-y-stack-lg" id="video">
-      <div className="text-center space-y-stack-sm">
-        <h2 className="font-h1 text-h1 text-[#051321]">See Clair in Action</h2>
+    <section className="reveal max-w-7xl mx-auto px-6 md:px-12 py-40 space-y-16" id="video">
+      <div className="text-center space-y-6">
+        <h2 className="font-display text-h1 text-[#051321]">See Clair in Action</h2>
       </div>
       <div className="max-w-5xl mx-auto group cursor-pointer stagger-item">
         <div className="relative aspect-video rounded-2xl overflow-hidden shadow-premium border border-[#051321]/5 transition-all duration-500 hover:shadow-[0px_30px_60px_rgba(58,72,88,0.25)]">
@@ -24,7 +24,7 @@ export default function Video() {
             </div>
           </div>
         </div>
-        <p className="text-center mt-stack-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+        <p className="text-center mt-10 text-body-md text-on-surface-variant max-w-2xl mx-auto">
           Watch how Clair processes complex narratives in real-time to deliver evidence-based clarity.
         </p>
       </div>
